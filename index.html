@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Finanzas en Pareja</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body style="display: flex; justify-content: center; align-items: center;">
+
+    <div class="glass-panel login-container"
+        style="padding: 40px; width: 100%; max-width: 400px; animation: slideUp 0.8s ease-out;">
+        <div style="text-align: center; margin-bottom: 30px;">
+            <i class="fas fa-wallet" style="font-size: 3rem; color: var(--accent-color); margin-bottom: 10px;"></i>
+            <h1 style="font-size: 2rem; margin-bottom: 5px;">Bienvenidos</h1>
+            <p style="color: var(--text-secondary);">Gestiona tus finanzas juntos</p>
+        </div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <input type="email" id="email" class="form-input" placeholder=" " required>
+                <label for="email" class="form-label">Correo Electrónico</label>
+            </div>
+
+            <div class="form-group">
+                <input type="password" id="password" class="form-input" placeholder=" " required>
+                <label for="password" class="form-label">Contraseña</label>
+            </div>
+
+            <div
+                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; font-size: 0.9rem;">
+                <label style="display: flex; align-items: center; cursor: pointer; color: var(--text-secondary);">
+                    <input type="checkbox" style="margin-right: 8px; accent-color: var(--accent-color);"> Recordarme
+                </label>
+                <a href="#" style="font-size: 0.9rem;">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Iniciar Sesión</button>
+        </form>
+
+        <div style="margin-top: 30px; text-align: center;">
+            <p style="color: var(--text-secondary); margin-bottom: 15px; font-size: 0.9rem;">O continúa con</p>
+            <div style="display: flex; justify-content: center; gap: 15px;">
+                <button class="glass-panel"
+                    style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: 0.3s;">
+                    <i class="fab fa-google" style="color: white; font-size: 1.2rem;"></i>
+                </button>
+                <button class="glass-panel"
+                    style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: 0.3s;">
+                    <i class="fab fa-apple" style="color: white; font-size: 1.2rem;"></i>
+                </button>
+                <button class="glass-panel"
+                    style="width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: 0.3s;">
+                    <i class="fab fa-facebook-f" style="color: white; font-size: 1.2rem;"></i>
+                </button>
+            </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 25px; color: var(--text-secondary); font-size: 0.9rem;">
+            ¿No tienes cuenta? <a href="register.html">Registrate</a>
+        </p>
+    </div>
+
+    <style>
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .login-container:hover {
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>
